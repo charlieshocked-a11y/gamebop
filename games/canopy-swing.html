@@ -1352,8 +1352,10 @@ function updAnim(dt) {
   if (A.emoT <= 0) { const prev = A.emo; A.emo = P.st === 'dead' ? 'panic' : G.won ? 'cheer' : (P.st === 'air' && P.vy > 650 && !G.target && !P.glide) ? 'panic' : P.st === 'rope' ? (sp > 800 ? 'grin' : 'focus') : 'happy';
     if (P.combo >= 3 && A.emo !== 'panic') A.emo = 'grin'; if (A.emo === 'panic' && prev !== 'panic' && P.st === 'air' && eekT < 0) { eekT = 2.5; SFX.eek(); } }
   const at = armTargets(P, A), ft = footTargets(P, A), stiff = P.st === 'rope' || P.st === 'zip' || P.st === 'carry';
-  for (let i = 0; i < 2; i++) { const h = A.arms[i], kk = stiff ? 700 : 240, dmp = stiff ? 45 : 17; h.vx += ((at[i][0] - h.x) * kk - h.vx * dmp) * dt; h.vy += ((at[i][1] - h.y) * kk - h.vy * dmp) * dt; h.x += h.vx * dt; h.y += h.vy * dt;
-    const f = A.feet[i], tx = ft[i][0] - A.angV * 2.2; f.vx += ((tx - f.x) * 260 - f.vx * 18) * dt; f.vy += ((ft[i][1] - f.y) * 260 - f.vy * 18) * dt; f.x += f.vx * dt; f.y += f.vy * dt; }
+  { const nS = Math.max(1, Math.ceil(dt / (1 / 90))), sd = dt / nS; for (let ss = 0; ss < nS; ss++) // substeps keep the limb springs stable at low fps
+  for (let i = 0; i < 2; i++) { const h = A.arms[i], kk = stiff ? 700 : 240, dmp = stiff ? 45 : 17; h.vx += ((at[i][0] - h.x) * kk - h.vx * dmp) * sd; h.vy += ((at[i][1] - h.y) * kk - h.vy * dmp) * sd; h.x += h.vx * sd; h.y += h.vy * sd;
+    const f = A.feet[i], tx = ft[i][0] - A.angV * 2.2; f.vx += ((tx - f.x) * 260 - f.vx * 18) * sd; f.vy += ((ft[i][1] - f.y) * 260 - f.vy * 18) * sd; f.x += f.vx * sd; f.y += f.vy * sd;
+    if (!isFinite(h.x + h.y + h.vx + h.vy)) { h.x = at[i][0]; h.y = at[i][1]; h.vx = h.vy = 0; } if (!isFinite(f.x + f.y + f.vx + f.vy)) { f.x = ft[i][0]; f.y = ft[i][1]; f.vx = f.vy = 0; } } }
   // tail (verlet, world space)
   const [rx, ry] = toW(P, A.ang, -7, 3);
   if (!A.tail || hyp(A.tail[0].x - rx, A.tail[0].y - ry) > 200) { A.tail = []; for (let i = 0; i < 12; i++) A.tail.push({ x: rx - i * 4.5 * P.face, y: ry + i * 2, px: rx - i * 4.5 * P.face, py: ry + i * 2 }); }
@@ -1411,7 +1413,7 @@ function drawHead(g, P, A, sk) {
   g.restore();
 }
 function drawVine(x1, y1, x2, y2, slack, prog) {
-  const vc = vineCol(), dx = x2 - x1, dy = y2 - y1, d = hyp(dx, dy) || 1, n = Math.max(6, Math.ceil(d / 16)), nx = -dy / d, ny = dx / d, t = G.time, pts = [];
+  const vc = vineCol(), dx = x2 - x1, dy = y2 - y1, d = hyp(dx, dy) || 1, n = Math.min(160, Math.max(6, Math.ceil(d / 16))), nx = -dy / d, ny = dx / d, t = G.time, pts = [];
   for (let i = 0; i <= n; i++) { const u = i / n, wv = (1 - prog) * 8 * Math.sin(u * 14 - t * 40) * u; pts.push([x1 + dx * u + nx * wv, y1 + dy * u + Math.sin(u * Math.PI) * slack + ny * wv]); }
   const path = () => { cx.beginPath(); pts.forEach((p, i) => i ? cx.lineTo(p[0], p[1]) : cx.moveTo(p[0], p[1])); };
   cx.lineCap = 'round'; cx.lineJoin = 'round';

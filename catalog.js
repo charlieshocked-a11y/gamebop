@@ -152,7 +152,7 @@ window.GAMEBOP_GAMES = [
  },
  {
   "slug": "keystorm",
-  "title": "Type or Die",
+  "title": "Meteor Typer",
   "category": "Typing",
   "tags": [
    "typing",
@@ -160,15 +160,20 @@ window.GAMEBOP_GAMES = [
    "symbols",
    "boss fights"
   ],
-  "blurb": "Type symbols, numbers and code fast or the city burns.",
+  "blurb": "Type the word, blast the meteor, save the town!",
   "controls": "Keyboard",
   "added": "2026-11-08",
-  "keywords": "typing keyboard words meteors space hard wpm type keystorm type or die",
+  "keywords": "typing keyboard words meteors space wpm boss town defense hard keystorm type or die meteor typer",
   "boards": [
    {
     "id": "keystorm",
     "label": "Best WPM",
     "fmt": "wpm"
+   },
+   {
+    "id": "keystorm:endless",
+    "label": "Endless",
+    "fmt": "int"
    }
   ],
   "file": "games/keystorm.html",
@@ -313,28 +318,15 @@ window.GAMEBOP_GAMES = [
    "physics",
    "courses"
   ],
-  "blurb": "27 tricky minigolf holes with slopes, ice and spinners",
+  "blurb": "54 wild mini golf holes: windmills, cannons, yetis and black holes!",
   "controls": "Mouse drag · Touch · Arrows + Space",
   "added": "2026-11-08",
-  "keywords": "golf minigolf mini golf putt sports ball physics pocket golf tricky putt",
+  "keywords": "golf minigolf mini golf putt windmill pirate ice haunted robot space physics pocket golf putt madness",
   "boards": [
    {
-    "id": "pocket-golf:garden",
-    "label": "Garden",
-    "fmt": "strokes",
-    "lower": true
-   },
-   {
-    "id": "pocket-golf:frost",
-    "label": "Frost",
-    "fmt": "strokes",
-    "lower": true
-   },
-   {
-    "id": "pocket-golf:neon",
-    "label": "Neon",
-    "fmt": "strokes",
-    "lower": true
+    "id": "pocket-golf:stars",
+    "label": "Total stars",
+    "fmt": "int"
    }
   ],
   "file": "games/pocket-golf.html",
@@ -350,13 +342,13 @@ window.GAMEBOP_GAMES = [
    "cute",
    "bakery"
   ],
-  "blurb": "Merge pastries into wedding cakes and serve the hungry line",
+  "blurb": "Merge treats, bonk raccoons, feed the hungry boss bear!",
   "controls": "Mouse/Touch drag · Space bake",
   "added": "2026-11-08",
-  "keywords": "merge baking bakery cake food cooking cute cafe shop block bakery grandma's cake shop",
+  "keywords": "cake merge bakery block bakery treats cupcakes customers raccoon boss chain puzzle cooking cute animals",
   "boards": [
    {
-    "id": "block-bakery",
+    "id": "block-bakery:v2",
     "label": "Endless · served",
     "fmt": "int"
    }
@@ -414,7 +406,7 @@ window.GAMEBOP_GAMES = [
  },
  {
   "slug": "terminal-rush",
-  "title": "Fast Hacker",
+  "title": "Hacker Dash",
   "category": "Typing",
   "tags": [
    "typing",
@@ -422,15 +414,15 @@ window.GAMEBOP_GAMES = [
    "hacker",
    "code"
   ],
-  "blurb": "Type real code at speed before the trace catches you",
+  "blurb": "Type fast, run faster: outrun the robot before it grabs you!",
   "controls": "Keyboard · Tab autocomplete · Esc pause",
   "added": "2026-11-08",
-  "keywords": "typing hacker hacking code programming keyboard hard computer terminal rush type like a hacker",
+  "keywords": "typing type words keyboard hacker dash fast hacker terminal rush raccoon robot chase wpm speed hard",
   "boards": [
    {
-    "id": "terminal-rush",
-    "label": "Overflow ∞",
-    "fmt": "lines"
+    "id": "terminal-rush:v2",
+    "label": "Endless",
+    "fmt": "m"
    }
   ],
   "file": "games/terminal-rush.html",
@@ -535,12 +527,19 @@ window.GAMEBOP_GAMES = [
    "turn-based",
    "2 player"
   ],
-  "blurb": "Blast craters, bury rivals, climb the ranks to Marshal",
+  "blurb": "Drag, aim, BOOM! Blast tanks across 20 wild battlefields",
   "controls": "Arrows · A/D · Space · Q/E · Mouse/Touch aim",
   "added": "2026-11-08",
-  "keywords": "tanks artillery war army explosions turn based worms 2 player multiplayer tank duel tanks a lot multiplayer online friends 2 player battle",
+  "keywords": "tanks tank wars tank duel artillery war army explosions turn based worms craters 2 player multiplayer online friends boss",
   "multi": true,
   "players": 4,
+  "boards": [
+   {
+    "id": "tank-duel",
+    "label": "Duels won",
+    "fmt": "int"
+   }
+  ],
   "file": "games/tank-duel.html",
   "thumb": "thumbs/tank-duel.jpg"
  },
@@ -570,10 +569,17 @@ window.GAMEBOP_GAMES = [
    "logic",
    "levels"
   ],
-  "blurb": "Hop like a knight, grab every gem, dodge guarding rooks.",
+  "blurb": "Hop like a knight, squash guards, stomp the King!",
   "controls": "Mouse/Touch · Arrows + Enter · Z undo · R restart · H hint",
   "added": "2026-11-08",
-  "keywords": "chess knight board puzzle brain logic knight quest the knight moves weird",
+  "keywords": "horsey knight quest chess knight horse hop puzzle castle guards boss king logic brain gems",
+  "boards": [
+   {
+    "id": "knight-quest",
+    "label": "Castle score",
+    "fmt": "int"
+   }
+  ],
   "file": "games/knight-quest.html",
   "thumb": "thumbs/knight-quest.jpg"
  },
@@ -609,24 +615,24 @@ window.GAMEBOP_GAMES = [
    "synthwave",
    "4-lane"
   ],
-  "blurb": "Tap neon notes to 15 live-synthesized tracks. Chase the S.",
+  "blurb": "Tap to the beat, dodge bombs, and drop the boss!",
   "controls": "D F J K (or arrows) · Touch lanes",
   "added": "2026-11-08",
-  "keywords": "music rhythm dance beat songs piano notes beat tapper tap the beat",
+  "keywords": "music rhythm beat tap tap beat beat tapper dance songs boss notes dodge bombs combo stages",
   "boards": [
    {
-    "id": "beat-tapper:easy",
-    "label": "Easy",
+    "id": "beat-tapper:v2-easy",
+    "label": "Easy total",
     "fmt": "int"
    },
    {
-    "id": "beat-tapper:normal",
-    "label": "Normal",
+    "id": "beat-tapper:v2-normal",
+    "label": "Normal total",
     "fmt": "int"
    },
    {
-    "id": "beat-tapper:hard",
-    "label": "Hard",
+    "id": "beat-tapper:v2-hard",
+    "label": "Hard total",
     "fmt": "int"
    }
   ],
@@ -642,13 +648,18 @@ window.GAMEBOP_GAMES = [
    "timer",
    "daily"
   ],
-  "blurb": "Drag through letters, blast bombs, chase giant long-word scores.",
+  "blurb": "Swipe words, launch bombs, smash monsters!",
   "controls": "Mouse/Touch drag · Type letters + Enter",
   "added": "2026-11-08",
-  "keywords": "word words boggle spelling vocabulary letters brain letter lattice big word energy",
+  "keywords": "word words spelling monsters smash bombs boggle letters vocabulary swipe boss daily letter lattice word smash",
   "boards": [
    {
-    "id": "letter-lattice",
+    "id": "letter-lattice:v2",
+    "label": "Endless",
+    "fmt": "int"
+   },
+   {
+    "id": "letter-lattice:daily-{day}",
     "label": "Daily",
     "fmt": "int"
    }
