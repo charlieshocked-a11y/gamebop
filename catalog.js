@@ -185,14 +185,14 @@ window.GAMEBOP_GAMES = [
   "category": "Puzzle",
   "tags": [
    "physics",
-   "puzzle",
+   "golf",
    "space",
    "3 stars"
   ],
-  "blurb": "Bend a marble's path with gravity wells into a black hole.",
-  "controls": "Mouse · Touch · Space",
+  "blurb": "Slingshot your ball around planets into a hungry black hole!",
+  "controls": "Drag & release · Arrows + Space · Touch",
   "added": "2026-11-08",
-  "keywords": "physics space marble planet gravity black hole puzzle brain gravity gulp feed the black hole",
+  "keywords": "physics space marble planet gravity black hole puzzle brain gulp feed the golf slingshot in one aim",
   "file": "games/gravity-gulp.html",
   "thumb": "thumbs/gravity-gulp.jpg"
  },
@@ -222,21 +222,21 @@ window.GAMEBOP_GAMES = [
  },
  {
   "slug": "neon-serpent",
-  "title": "Portal Snake",
+  "title": "Loopy Snake",
   "category": "Arcade",
   "tags": [
    "snake",
-   "neon",
-   "power-ups",
+   "bugs",
+   "bosses",
    "daily"
   ],
-  "blurb": "Glowing snake with portals, power-ups and a closing arena",
-  "controls": "Arrows/WASD · Swipe",
+  "blurb": "Loop your body around bugs to catch them. Catch a bunch at once!",
+  "controls": "Arrows/WASD or mouse steer · Space dash · Touch drag + DASH",
   "added": "2026-11-08",
-  "keywords": "snake retro classic arcade neon neon serpent snake, but glowy",
+  "keywords": "snake retro classic arcade neon serpent snake, but glowy portal loopy loop lasso bugs ladybug garden boss",
   "boards": [
    {
-    "id": "neon-serpent",
+    "id": "neon-serpent:v2",
     "label": "Endless",
     "fmt": "int"
    }
@@ -386,18 +386,18 @@ window.GAMEBOP_GAMES = [
   "category": "Action",
   "tags": [
    "shooter",
-   "roguelite",
    "space",
+   "bosses",
    "upgrades"
   ],
-  "blurb": "Blast rocks, grab ore, upgrade your ship, beat ten bosses",
-  "controls": "WASD move · Mouse aim & shoot · Touch dual sticks",
+  "blurb": "Blast rocks, grab gold, dash through bugs, beat giant bosses!",
+  "controls": "WASD/Arrows or mouse to fly · Space/click dash · Touch drag + tap",
   "added": "2026-11-08",
-  "keywords": "space ship shooter asteroids aliens bullet hell roguelite asteroid miner space rock blaster",
+  "keywords": "space ship shooter asteroids aliens bullet hell roguelite asteroid miner rock blaster rocks mining ore auto aim",
   "boards": [
    {
-    "id": "asteroid-miner",
-    "label": "Ore in one run",
+    "id": "asteroid-miner:v2",
+    "label": "Best sector score",
     "fmt": "int"
    }
   ],
@@ -458,18 +458,18 @@ window.GAMEBOP_GAMES = [
   "category": "Arcade",
   "tags": [
    "brick breaker",
-   "roguelite",
-   "upgrades",
-   "bosses"
+   "levels",
+   "bosses",
+   "power-ups"
   ],
-  "blurb": "Smash bricks, stack wild upgrades, topple five boss worlds",
-  "controls": "Mouse · Arrows/A D · Space · Touch drag",
+  "blurb": "Smash bricks, time perfect hits, free critters, topple brick bosses!",
+  "controls": "Mouse · Arrows/A D + Space · Touch drag + tap",
   "added": "2026-11-08",
-  "keywords": "brick breaker breakout paddle ball arcade bounce brigade bricks must fall",
+  "keywords": "brick breaker breakout paddle ball arcade bounce brigade bricks must fall smash multiball bosses levels",
   "boards": [
    {
-    "id": "bounce-brigade",
-    "label": "Score",
+    "id": "bounce-brigade:v2",
+    "label": "Total score",
     "fmt": "int"
    }
   ],
@@ -484,12 +484,19 @@ window.GAMEBOP_GAMES = [
    "match-3",
    "rpg",
    "battler",
-   "relics"
+   "bosses"
   ],
-  "blurb": "Match runes to slash, burn and freeze monsters",
-  "controls": "Mouse drag/click · Touch swipe",
+  "blurb": "Real-time match-3 battles: chain combos, smash bosses!",
+  "controls": "Swipe/Tap · Arrows + Enter · Space super",
   "added": "2026-11-08",
-  "keywords": "match 3 match-3 gems rpg battle monsters fantasy rune match match 3 monsters",
+  "keywords": "match 3 match-3 gems rpg battle monsters fantasy rune runes combo bosses tower",
+  "boards": [
+   {
+    "id": "rune-match:tower",
+    "label": "Tower floor",
+    "fmt": "int"
+   }
+  ],
   "file": "games/rune-match.html",
   "thumb": "thumbs/rune-match.jpg"
  },
@@ -738,13 +745,13 @@ window.GAMEBOP_GAMES = [
   "tags": [
    "typing",
    "racing",
-   "hard",
-   "ghosts"
+   "nitro",
+   "leagues"
   ],
-  "blurb": "Type fast to race your car past rivals and your own ghost!",
+  "blurb": "Type to drive, fire NITRO and beat 14 leagues of rivals!",
   "controls": "Keyboard",
   "added": "2026-11-08",
-  "keywords": "typing race racing keyboard wpm hard words ghost typer race your ghost multiplayer online race friends 2 player Beat Your Ghost ghost",
+  "keywords": "typing race racing keyboard wpm hard words ghost typer your multiplayer online friends 2 player Beat Your Ghost nitro cars kids leagues",
   "multi": true,
   "players": 4,
   "boards": [
@@ -775,17 +782,18 @@ window.GAMEBOP_GAMES = [
  },
  {
   "slug": "ice-slide",
-  "title": "Frozen Pond",
+  "title": "Penguin Slide",
   "category": "Puzzle",
   "tags": [
    "sliding",
    "logic",
-   "penguins"
+   "penguins",
+   "fish"
   ],
-  "blurb": "Slide, push and melt your way through 60 frosty puzzles",
-  "controls": "Arrows/WASD · Swipe",
+  "blurb": "Slide across the ice, gobble every fish, land on the nest!",
+  "controls": "Arrows/WASD · Swipe · Tap",
   "added": "2026-11-08",
-  "keywords": "ice penguin sliding snow winter puzzle brain ice slide slide on ice",
+  "keywords": "ice penguin sliding snow winter puzzle brain slide on frozen pond fish logic",
   "file": "games/ice-slide.html",
   "thumb": "thumbs/ice-slide.jpg"
  },
@@ -931,17 +939,17 @@ window.GAMEBOP_GAMES = [
  {
   "slug": "gale-regatta",
   "title": "Sail Race",
-  "keywords": "sailing sailboat boat racing regatta wind ocean sea yacht catamaran career upgrades gale regatta sailboat racers",
+  "keywords": "sailing sailboat boat racing regatta wind ocean sea yacht catamaran career upgrades gale racers swing slingshot buoys rivals",
   "deep": false,
   "category": "Racing",
   "tags": [
    "sailing",
-   "career",
-   "upgrades",
-   "ghost racing"
+   "racing",
+   "swing",
+   "upgrades"
   ],
-  "blurb": "Read the wind, trim your sail, and out-tack five rivals.",
-  "controls": "A/D or ←→ steer · W/S trim · Space tack · Touch pads + trim slider",
+  "blurb": "Swing round the buoys and fling past five rival boats!",
+  "controls": "←→ steer · Hold Space swing · Mouse point + hold · Touch ◀ ▶ + SWING",
   "added": "2026-11-10",
   "boards": [
    {
