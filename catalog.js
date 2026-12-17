@@ -99,30 +99,31 @@ window.GAMEBOP_GAMES = [
    "neon",
    "ghost racing"
   ],
-  "blurb": "Drift tiny glowing cars, build embers, unleash blazing boosts.",
-  "controls": "Arrows/WASD · Space drift · Touch",
+  "blurb": "Drift, boost and jump through canyon, snow and lava tracks",
+  "controls": "←/→ steer · Space drift · Mouse point+hold · Touch sides + ◉",
   "added": "2026-11-08",
-  "keywords": "car racing drift race track time trial driving vehicle neon ember drift hot tires",
+  "keywords": "car racing drift race track top-down boost jumps shortcut snow lava canyon ember drift tiny drifters",
   "boards": [
    {
-    "id": "ember-drift:ash-canyon",
-    "label": "Ash Canyon cup",
+    "id": "ember-drift:v2-canyon",
+    "label": "Canyon Cup",
     "fmt": "sec2",
     "lower": true
    },
    {
-    "id": "ember-drift:frost-neon",
-    "label": "Frost Neon cup",
+    "id": "ember-drift:v2-snow",
+    "label": "Snow Cup",
     "fmt": "sec2",
     "lower": true
    },
    {
-    "id": "ember-drift:void-core",
-    "label": "Void Core cup",
+    "id": "ember-drift:v2-lava",
+    "label": "Lava Cup",
     "fmt": "sec2",
     "lower": true
    }
   ],
+  "remade": "2026-12-17",
   "file": "games/ember-drift.html",
   "thumb": "thumbs/ember-drift.jpg"
  },
@@ -254,10 +255,18 @@ window.GAMEBOP_GAMES = [
    "upgrades",
    "dig"
   ],
-  "blurb": "Drill to the 1000m core, sell ore, upgrade your pod",
-  "controls": "Arrows/WASD · E bomb · Touch d-pad",
+  "blurb": "Drill deep, grab ore, and make it home alive!",
+  "controls": "Arrows/WASD · E bomb · Hold mouse/finger where to dig",
   "added": "2026-11-08",
-  "keywords": "mining dig drill ore underground cave upgrade miner mine deep dig to the middle",
+  "keywords": "mining dig drill ore underground cave treasure worm upgrade miner digger dan mine deep dig to the middle",
+  "boards": [
+   {
+    "id": "mine-deep",
+    "label": "Best haul",
+    "fmt": "money"
+   }
+  ],
+  "remade": "2026-12-17",
   "file": "games/mine-deep.html",
   "thumb": "thumbs/mine-deep.jpg"
  },
@@ -271,10 +280,10 @@ window.GAMEBOP_GAMES = [
    "upgrades",
    "lava"
   ],
-  "blurb": "Wall-jump up an endless tower ahead of rising lava",
-  "controls": "Arrows/WASD · Space jump · Shift dash · Touch",
+  "blurb": "Wall-kick up the tower before the lava gets you!",
+  "controls": "Tap / Click / Space (one button)",
   "added": "2026-11-08",
-  "keywords": "jumping jump climbing tower platformer endless lava sky hopper the lava is rising",
+  "keywords": "lava climb wall jump kick tower climbing endless one button lava rising sky hopper platformer the lava is rising",
   "boards": [
    {
     "id": "sky-hopper",
@@ -282,6 +291,7 @@ window.GAMEBOP_GAMES = [
     "fmt": "m"
    }
   ],
+  "remade": "2026-12-17",
   "file": "games/sky-hopper.html",
   "thumb": "thumbs/sky-hopper.jpg"
  },
@@ -510,17 +520,18 @@ window.GAMEBOP_GAMES = [
    "trick shots",
    "arcade"
   ],
-  "blurb": "Flick perfect arcs, swish trick shots, chase combo streaks",
-  "controls": "Mouse drag · Touch drag",
+  "blurb": "Time the perfect release, catch fire, swish across four courts",
+  "controls": "Drag back & release · Hold/release Space · Touch drag",
   "added": "2026-11-08",
-  "keywords": "basketball sports shooting hoops ball hoop shot nothing but net",
+  "keywords": "basketball sports shooting hoops hoop shot swish trick shots streak on fire rooftop beach gym nothing but net",
   "boards": [
    {
-    "id": "hoop-shot",
+    "id": "hoop-shot:v2",
     "label": "Arcade",
     "fmt": "int"
    }
   ],
+  "remade": "2026-12-17",
   "file": "games/hoop-shot.html",
   "thumb": "thumbs/hoop-shot.jpg"
  },
@@ -560,10 +571,11 @@ window.GAMEBOP_GAMES = [
    "platformer",
    "bosses"
   ],
-  "blurb": "Wall-run, dash-slash and outrun four deadly boss lords",
-  "controls": "Space/Up jump · Shift/Right dash · Tap/Swipe",
+  "blurb": "Slash enemies in half and chain kills through 40 stages",
+  "controls": "Space/↑ jump · Shift/→ slash · Tap left/right",
   "added": "2026-11-08",
-  "keywords": "ninja runner endless run sword samurai action dash ninja ninja in a hurry",
+  "keywords": "ninja runner dash slash sword samurai action chain combo bosses platformer ninja dash ninja in a hurry",
+  "remade": "2026-12-17",
   "file": "games/dash-ninja.html",
   "thumb": "thumbs/dash-ninja.jpg"
  },
@@ -724,17 +736,18 @@ window.GAMEBOP_GAMES = [
    "flips",
    "upgrades"
   ],
-  "blurb": "Flip, wheelie and fuel-hunt across six wild worlds",
-  "controls": "Arrows/WASD · Touch pedals",
+  "blurb": "Gas, brake, flip! 36 wild stunt stages to the finish flag",
+  "controls": "→/← or W/S · Space gas · Mouse halves · Touch pedals",
   "added": "2026-11-08",
-  "keywords": "motorbike motorcycle bike dirt hill climb physics driving vehicle stunts moto hill wheelie hills",
+  "keywords": "motorbike motorcycle dirt bike hill climb stunts flips loops jumps stages physics moto hill wheelie",
   "boards": [
    {
-    "id": "moto-hill",
-    "label": "Distance",
-    "fmt": "m"
+    "id": "moto-hill:stars",
+    "label": "Total stars",
+    "fmt": "int"
    }
   ],
+  "remade": "2026-12-17",
   "file": "games/moto-hill.html",
   "thumb": "thumbs/moto-hill.jpg"
  },
@@ -773,10 +786,18 @@ window.GAMEBOP_GAMES = [
    "tower defense",
    "shooter"
   ],
-  "blurb": "Build by day, blast cartoon zombies by night",
-  "controls": "WASD + Mouse · Touch twin sticks",
+  "blurb": "Just move. You auto-shoot. Build turrets. Survive the night!",
+  "controls": "WASD/Arrows · Mouse hold · Touch drag · tap pads to build",
   "added": "2026-11-08",
-  "keywords": "zombies zombie survival shooter base building defense horror zombie fort zombies at the door",
+  "keywords": "zombies zombie survival shooter base defense turrets horde night cabin zombie fort zombie night",
+  "boards": [
+   {
+    "id": "zombie-fort",
+    "label": "Best night",
+    "fmt": "int"
+   }
+  ],
+  "remade": "2026-12-17",
   "file": "games/zombie-fort.html",
   "thumb": "thumbs/zombie-fort.jpg"
  },
@@ -872,18 +893,19 @@ window.GAMEBOP_GAMES = [
    "combos",
    "career"
   ],
-  "blurb": "Flip, grind and manual huge combos across sunset city spots",
-  "controls": "Arrows · Z ollie · X flip · C grab · Touch joystick + 3 buttons",
-  "keywords": "skateboard skating skate kickflip grind tricks combo sports sunset city ramps kickflip alley skate street",
+  "blurb": "One button: hold to pop, tap to flip, grind everything!",
+  "controls": "One button: Space / click / tap anywhere",
+  "keywords": "skateboard skating skate kickflip grind tricks combo one button levels sunset city kickflip alley sk8 street",
   "deep": false,
   "added": "2026-11-09",
   "boards": [
    {
-    "id": "kickflip-alley",
-    "label": "2-min sessions",
+    "id": "kickflip-alley:v2",
+    "label": "Free Line",
     "fmt": "int"
    }
   ],
+  "remade": "2026-12-17",
   "file": "games/kickflip-alley.html",
   "thumb": "thumbs/kickflip-alley.jpg"
  },
