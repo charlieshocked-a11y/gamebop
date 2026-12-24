@@ -943,14 +943,14 @@ window.GAMEBOP_GAMES = [
    "time management",
    "upgrades"
   ],
-  "blurb": "Boil, slice, sizzle and serve ramen at a cozy night-market stall!",
-  "controls": "Mouse/Touch drag or tap · Keys A-L, Q/W/E, 1-4, Enter",
+  "blurb": "Toss noodles on GOLD, juggle pots, beat the dinner rush.",
+  "controls": "Tap pot on GOLD (Space) · Tap toppings · Mouse / Touch / Keys",
   "keywords": "cooking noodles ramen restaurant food time management chef customers kitchen serving night market noodle rush ramen stand",
   "deep": false,
   "added": "2026-11-09",
   "boards": [
    {
-    "id": "noodle-rush",
+    "id": "noodle-rush:v2",
     "label": "Endless",
     "fmt": "money"
    }
@@ -1064,12 +1064,12 @@ window.GAMEBOP_GAMES = [
    "wind",
    "skill"
   ],
-  "blurb": "Draw, breathe, release. Beat the wind to win the Summit.",
-  "controls": "Mouse drag · Shift/right-click steady · Touch + Steady button",
+  "blurb": "Drag, steady, release. Beat three rivals for the mountain gold.",
+  "controls": "Hold + drag to aim, release to shoot · Mouse / Touch / Arrows+Space",
   "added": "2026-11-10",
   "boards": [
    {
-    "id": "quiver-peak",
+    "id": "quiver-peak:v2",
     "label": "Storm Range",
     "fmt": "int"
    }
@@ -1329,8 +1329,8 @@ window.GAMEBOP_GAMES = [
    "physics",
    "relaxing"
   ],
-  "blurb": "Hold to climb, release to swoop, loop-the-loop your kite!",
-  "controls": "Hold Space / Mouse / Touch",
+  "blurb": "Steer your kite, loop through ribbons, dodge gulls and storms.",
+  "controls": "Mouse/drag or ↑↓ steer · Click/Tap/Space loop",
   "added": "2026-11-13",
   "file": "games/loopkite.html",
   "thumb": "thumbs/loopkite.jpg"
@@ -1392,7 +1392,7 @@ window.GAMEBOP_GAMES = [
    "growing",
    "winter"
   ],
-  "blurb": "Roll, hop for powder puffs, stomp everything into a mega snowball!",
+  "blurb": "Roll, hop, grow huge, then stomp the Yeti King flat.",
   "controls": "Space / Tap (hold = higher hop) · Esc pause",
   "added": "2026-11-13",
   "file": "games/snowbigger.html",
