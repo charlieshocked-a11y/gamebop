@@ -137,7 +137,7 @@ window.GAMEBOP_GAMES = [
    "timed",
    "bosses"
   ],
-  "blurb": "Grab nectar, race home with your bee train, bonk wasps!",
+  "blurb": "Grab nectar, race home, outsmart charging boss bugs!",
   "controls": "Mouse / touch drag · Arrows + Space",
   "added": "2026-11-08",
   "keywords": "bee bees insect hive honey colony idle clicker incremental nature build hive mind bee business",
@@ -472,7 +472,7 @@ window.GAMEBOP_GAMES = [
    "bosses",
    "power-ups"
   ],
-  "blurb": "Smash bricks, time perfect hits, free critters, topple brick bosses!",
+  "blurb": "Time perfect smashes, crush brick columns, shatter boss shields!",
   "controls": "Mouse · Arrows/A D + Space · Touch drag + tap",
   "added": "2026-11-08",
   "keywords": "brick breaker breakout paddle ball arcade bounce brigade bricks must fall smash multiball bosses levels",
@@ -699,7 +699,7 @@ window.GAMEBOP_GAMES = [
   "blurb": "Drop honey, match 3, and chain merges to beat the hornets!",
   "controls": "Mouse / touch · Arrows + Space · X swap · Z undo",
   "added": "2026-11-08",
-  "keywords": "2048 numbers merge math puzzle hexagon hex merge 2048 hex Hex 2048 2048 hexagon",
+  "keywords": "bee bees honey hive match 3 match-3 merge drop puzzle hornets boss hexagon hex merge 2048",
   "boards": [
    {
     "id": "hex-merge:v2",
@@ -761,7 +761,7 @@ window.GAMEBOP_GAMES = [
    "nitro",
    "leagues"
   ],
-  "blurb": "Type to drive, fire NITRO and beat 14 leagues of rivals!",
+  "blurb": "Type to drive, fire nitro, win photo finishes in 13 leagues!",
   "controls": "Keyboard",
   "added": "2026-11-08",
   "keywords": "typing race racing keyboard wpm hard words ghost typer your multiplayer online friends 2 player Beat Your Ghost nitro cars kids leagues",
@@ -919,7 +919,7 @@ window.GAMEBOP_GAMES = [
    "routing",
    "levels"
   ],
-  "blurb": "Flip switches and steer toy trains home before they crash!",
+  "blurb": "Flip switches, dodge crashes and chase perfect runs on a toy railway!",
   "controls": "Mouse/Touch tap · 1-9 switches · F fast-forward · P pause",
   "keywords": "train trains railway switches junction tracks routing stations model railroad diorama colours puzzle junction jam don't crash the trains",
   "deep": false,
@@ -996,7 +996,7 @@ window.GAMEBOP_GAMES = [
    "water",
    "garden"
   ],
-  "blurb": "Dig channels, guide real flowing water, and make thirsty gardens bloom.",
+  "blurb": "Dig tunnels, aim geysers, race the clock to bloom every flower!",
   "controls": "Mouse/touch drag to dig · Tap gadgets · Space flow · Z undo · R restart",
   "added": "2026-11-10",
   "file": "games/trickle-valley.html",
